@@ -1,0 +1,129 @@
+# ============================================================
+# ROOT .gitignore — Python Backend + React/Vite Frontend
+# ============================================================
+
+
+# ─────────────────────────────────────────
+# Python / Backend
+# ─────────────────────────────────────────
+
+# Virtual environments
+venv/
+env/
+.venv/
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# Environment variables (secrets)
+.env
+.env.*
+!.env.example
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# MyPy / type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Logs
+*.log
+logs/
+
+
+# ─────────────────────────────────────────
+# Node.js / Frontend
+# ─────────────────────────────────────────
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Vite build output
+frontend/dist/
+frontend/.vite/
+
+# Next.js (if applicable)
+.next/
+out/
+
+# Environment variables (secrets)
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Package manager locks (keep only one — remove if you want to commit them)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+
+# ─────────────────────────────────────────
+# IDEs & Editors
+# ─────────────────────────────────────────
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains (PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+
+
+# ─────────────────────────────────────────
+# OS Generated Files
+# ─────────────────────────────────────────
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+
+# ─────────────────────────────────────────
+# Misc
+# ─────────────────────────────────────────
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Test artifacts
+test-results/
+playwright-report/
